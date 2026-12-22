@@ -1,6 +1,7 @@
 # StudentPulse AI
 
 **Tagline:** *Bridge the Gap Between Your Curriculum and Your Career.*
+<br>
 **Demo video** https://drive.google.com/file/d/1Q_0Gnv6HuF6iDF5tRMrp2P63jemheHhx/view?usp=drive_link
 
 StudentPulse AI is an AI-powered student success, industry skill benchmarking, and career-readiness platform built with **React + Vite + Tailwind CSS + Recharts**, **Python FastAPI**, **Supabase (PostgreSQL, Auth, RLS)**, and **Google Gemini 2.5 Flash**.
